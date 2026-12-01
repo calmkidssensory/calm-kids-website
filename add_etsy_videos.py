@@ -153,7 +153,7 @@ PAGE_HEAD = '''<!DOCTYPE html>
 <meta name="description" content="Watch single pages from our coloring books being colored with soft pencils, a quiet look at how a finished page can look." />
 <link rel="canonical" href="https://calmkidssensory.com/coloring-samples.html" />
 <link rel="icon" type="image/png" href="images/logo.png" />
-<link rel="stylesheet" href="css/site.css?v=20261201c" />
+<link rel="stylesheet" href="css/site.css?v=20261201d" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

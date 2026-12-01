@@ -7,7 +7,7 @@
 <title>Sensory-Friendly Coloring Books for Kids | Calm Kids Sensory</title>
 <meta name="description" content="Low-stimulation, sensory-friendly coloring books for toddlers and kids by Calm Kids Sensory and PikMe Publishing." />
 <link rel="icon" type="image/png" href="images/logo.png" />
-<link rel="stylesheet" href="css/site.css?v=20261201c" />
+<link rel="stylesheet" href="css/site.css?v=20261201d" />
 <!-- OG-TWITTER:START -->
 <meta property="og:title" content="Sensory-Friendly Coloring Books for Kids | Calm Kids Sensory" />
 <meta property="og:description" content="Low-stimulation, sensory-friendly coloring books for toddlers and kids by Calm Kids Sensory and PikMe Publishing." />
@@ -65,7 +65,8 @@
       <p class="brand-sub">PikMe Publishing</p>
       <p class="brand-tagline">Quiet, screen-free coloring books made for sensory-sensitive moments.</p>
     </div>
-    <nav class="site-nav">
+    <nav class="site-nav" id="site-nav">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
       <a href="#books">Coloring Books</a>
       <a href="videos.html">Videos</a>
       <a href="coloring-samples.html">Coloring Samples</a>
@@ -900,5 +901,20 @@
 <script src="js/starter-pack-form.js" defer></script>
 
 <script src="js/tracking.js" defer></script>
+<script>
+(function () {
+  var nav = document.getElementById('site-nav');
+  if (!nav) return;
+  var btn = nav.querySelector('.nav-toggle');
+  function set(open) {
+    nav.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  btn.addEventListener('click', function () { set(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  document.addEventListener('click', function (e) { if (!nav.contains(e.target)) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+})();
+</script>
 </body>
 </html>
