@@ -217,7 +217,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <title>{title_tag_text} &mdash; Calm Kids Sensory</title>
 <meta name="description" content="{meta_description}" />
 <link rel="icon" type="image/png" href="../images/logo.png" />
-<link rel="stylesheet" href="../css/site.css?v=20261201b" />
+<link rel="stylesheet" href="../css/site.css?v=20261201c" />
 <!-- OG-TWITTER:START -->
 <meta property="og:title" content="{title_tag_text} &mdash; Calm Kids Sensory" />
 <meta property="og:description" content="{meta_description}" />

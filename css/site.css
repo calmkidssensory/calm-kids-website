@@ -1797,3 +1797,51 @@ body.js-reveal [data-reveal].is-visible {
   box-shadow: 0 8px 18px rgba(143, 158, 139, 0.22);
 }
 @media (max-width: 380px) { .connect-buttons { grid-template-columns: 1fr; } }
+
+/* Mobile navigation: tidy two-column grid of soft chips instead of one
+   giant wrapped pill. Placed last so it wins over the earlier rules. */
+@media (max-width: 640px) {
+  nav.site-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+    max-width: 420px;
+    margin: 28px auto 0;
+    padding: 14px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.72);
+    box-shadow: var(--shadow);
+  }
+
+  nav.site-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 10px 12px;
+    font-size: 0.9rem;
+    text-align: center;
+    white-space: normal;
+    line-height: 1.2;
+    background: var(--white);
+    border: 1px solid rgba(182, 147, 90, 0.18);
+    border-radius: 16px;
+    text-shadow: none;
+  }
+
+  nav.site-nav a:first-child {
+    grid-column: 1 / -1;
+    background: var(--sage-ink);
+    border-color: transparent;
+    color: var(--white);
+  }
+
+  nav.site-nav a:hover,
+  nav.site-nav a:focus-visible,
+  nav.site-nav a:active {
+    background: var(--sage-text);
+    border-color: transparent;
+    color: var(--white);
+  }
+}
